@@ -1,0 +1,98 @@
+/* Whole section */
+.portfolio {
+    width: 100%;
+    padding: 60px 10%;
+    background: #000;
+    /* Black background */
+    color: #fff;
+    /* White text */
+    font-family: 'Georgia', 'Times New Roman', serif;
+    /* Serif style like Wix */
+}
+
+/* Main heading */
+.portfolio-main-title {
+    text-align: left;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+/* Intro text */
+.portfolio-intro {
+    font-size: 1.2rem;
+    margin-bottom: 50px;
+    max-width: 700px;
+    line-height: 1.6;
+}
+
+/* Each project row */
+.portfolio-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+/* Alternating layout */
+.portfolio-item.left .portfolio-image {
+    order: 1;
+}
+
+.portfolio-item.left .portfolio-desc {
+    order: 2;
+    padding-left: 40px;
+}
+
+.portfolio-item.right .portfolio-desc {
+    order: 1;
+    padding-right: 40px;
+}
+
+.portfolio-item.right .portfolio-image {
+    order: 2;
+}
+
+/* Image styling */
+.portfolio-image img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Project description */
+.portfolio-desc {
+    max-width: 500px;
+}
+
+.portfolio-desc h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.portfolio-desc p {
+    font-size: 1rem;
+    color: #ddd;
+    line-height: 1.6;
+}
+
+
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .portfolio-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portfolio-desc {
+        padding: 20px 0 0;
+    }
+
+    .portfolio-image img {
+        width: 100%;
+        max-width: 350px;
+    }
+}

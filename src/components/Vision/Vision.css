@@ -1,0 +1,68 @@
+.vision-section {
+    background-color: #000;
+    /* black background */
+    color: #fff;
+    padding: 80px 20px;
+}
+
+.vision-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 50px;
+    flex-wrap: wrap;
+    /* responsive */
+}
+
+.vision-image img {
+    width: 350px;
+    height: auto;
+    border-radius: 6px;
+    object-fit: cover;
+    display: block;
+}
+
+.vision-content {
+    flex: 1;
+    min-width: 320px;
+    margin-left: 140px;
+}
+
+.vision-heading {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.vision-subheading {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.vision-description {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #ddd;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.vision-button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    background-color: #fff;
+    color: #000;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.vision-button:hover {
+    background-color: #ddd;
+}

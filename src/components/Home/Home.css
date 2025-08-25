@@ -1,0 +1,58 @@
+.home-section {
+    background-color: #0c0c1d;
+    /* Dark background */
+    color: white;
+    padding: 60px 100px;
+    min-height: 100vh;
+}
+
+.home-header {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.home-header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.home-header hr {
+    border: none;
+    height: 1px;
+    background-color: #444;
+    /* Thin horizontal line */
+    width: 100%;
+}
+
+.home-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-left img {
+    margin-top: 60px;
+    width: 400px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.home-right {
+    max-width: 500px;
+    padding-left: 50px;
+}
+
+.home-right h2 {
+    margin-top: 100px;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.home-right p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #d0d0d0;
+}
