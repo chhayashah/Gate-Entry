@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/Gate-Entry/static/css/main.722643e5.css",
+    "main.js": "/Gate-Entry/static/js/main.0c9a2a32.js",
+    "static/media/TPX.png": "/Gate-Entry/static/media/TPX.a241e36e7d97e1ba9067.png",
+    "static/media/canteen.jpg": "/Gate-Entry/static/media/canteen.616f0a18cae688296493.jpg",
+    "static/media/icp.jpg": "/Gate-Entry/static/media/icp.4c7ac1b678fa1934b5bc.jpg",
+    "static/media/vehicle.jpg": "/Gate-Entry/static/media/vehicle.3508f0c60d226e09ff62.jpg",
+    "static/media/footer.jpg": "/Gate-Entry/static/media/footer.df83ed0ea917822de1b7.jpg",
+    "static/media/vision.jpg": "/Gate-Entry/static/media/vision.6a17030f80f98acbd08a.jpg",
+    "static/media/Soddy.png": "/Gate-Entry/static/media/Soddy.baf5fd3b8d5021eba628.png",
+    "static/media/visitor.jpg": "/Gate-Entry/static/media/visitor.ce94907fd4136839ac12.jpg",
+    "static/media/staff.jpg": "/Gate-Entry/static/media/staff.b5369f2542e970e654e1.jpg",
+    "static/media/access.jpg": "/Gate-Entry/static/media/access.a65a8037ce5831c56987.jpg",
+    "static/media/nest.png": "/Gate-Entry/static/media/nest.c99981e748a5e6735250.png",
+    "index.html": "/Gate-Entry/index.html",
+    "main.722643e5.css.map": "/Gate-Entry/static/css/main.722643e5.css.map",
+    "main.0c9a2a32.js.map": "/Gate-Entry/static/js/main.0c9a2a32.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.722643e5.css",
+    "static/js/main.0c9a2a32.js"
+  ]
+}
